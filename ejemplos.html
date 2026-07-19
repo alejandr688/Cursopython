@@ -1,0 +1,282 @@
+﻿<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Ejemplos de programas | Curso de Python desde Cero</title>
+    <meta name="description" content="Ejemplos de programas en Python, pandas y Matplotlib para promocionar el curso." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+    <link rel="icon" type="image/png" href="favicon.png" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="Inicio"><span class="brand-mark">Py</span><span>Curso Python</span></a>
+      <button class="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false"><span></span><span></span><span></span></button>
+      <nav class="nav-links" aria-label="Navegacion principal">
+        <a href="temario.html">Temario</a>
+        <a href="ejemplos.html">Ejemplos</a>
+        <a href="incluye.html">Incluye</a>
+        <a href="precio.html">Precio</a>
+        <a class="nav-cta" data-whatsapp href="#">Inscribirme</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="page-hero">
+        <div>
+          <p class="section-kicker">Ejemplos reales</p>
+          <h1>Programas que los alumnos pueden construir paso a paso</h1>
+          <p>
+            Practicas de programacion, analisis de datos y visualizacion ejecutadas en Visual Studio Code.
+          </p>
+          <div class="mini-nav">
+            <a href="#basicos">Basicos</a>
+            <a href="#intermedios">Intermedios</a>
+            <a href="#datos">Datos</a>
+            <a href="#practicas">VS Code</a>
+          </div>
+        </div>
+        <img src="assets/tools.png" alt="Herramientas para aprender Python y analisis de datos" />
+      </section>
+
+      <section class="section" id="basicos">
+        <div class="section-heading">
+          <p class="section-kicker">Python desde cero</p>
+          <h2>Ejemplos basicos para las primeras clases</h2>
+        </div>
+        <div class="program-grid">
+          <article class="program-card">
+            <h2>1. Saludo personalizado</h2>
+            <p>Practica variables, texto y entrada de datos.</p>
+            <pre class="code-block"><code>nombre = input("Tu nombre: ")
+print("Hola", nombre)
+print("Bienvenido al curso de Python")</code></pre>
+            <span class="result-line">Resultado: Hola Ana, bienvenido al curso.</span>
+          </article>
+          <article class="program-card">
+            <h2>2. Calculadora de descuentos</h2>
+            <p>Usa operaciones y formato de resultados.</p>
+            <pre class="code-block"><code>precio = 850
+descuento = 0.15
+final = precio - (precio * descuento)
+print(f"Total a pagar: ${final}")</code></pre>
+            <span class="result-line">Resultado: total a pagar $722.5</span>
+          </article>
+          <article class="program-card">
+            <h2>3. Conversor de temperatura</h2>
+            <p>Convierte grados Celsius a Fahrenheit.</p>
+            <pre class="code-block"><code>celsius = 28
+fahrenheit = (celsius * 9 / 5) + 32
+print(f"{celsius} C = {fahrenheit} F")</code></pre>
+            <span class="result-line">Salida: 28 C = 82.4 F</span>
+          </article>
+          <article class="program-card">
+            <h2>4. Clasificador de edad</h2>
+            <p>Introduce condicionales con casos simples.</p>
+            <pre class="code-block"><code>edad = 17
+if edad >= 18:
+    print("Mayor de edad")
+else:
+    print("Menor de edad")</code></pre>
+            <span class="result-line">Salida: Menor de edad</span>
+          </article>
+          <article class="program-card">
+            <h2>5. Promedio de calificaciones</h2>
+            <p>Trabaja listas y calculos acumulados.</p>
+            <pre class="code-block"><code>calificaciones = [9, 8, 10, 7]
+promedio = sum(calificaciones) / len(calificaciones)
+print(f"Promedio: {promedio}")</code></pre>
+            <span class="result-line">Resultado: Promedio 8.5</span>
+          </article>
+          <article class="program-card">
+            <h2>6. Tabla de multiplicar</h2>
+            <p>Primer uso de ciclos para automatizar tareas.</p>
+            <pre class="code-block"><code>numero = 7
+for i in range(1, 11):
+    print(numero, "x", i, "=", numero * i)</code></pre>
+            <span class="result-line">Salida: 7 x 1 = 7 ... 7 x 10 = 70</span>
+          </article>
+        </div>
+      </section>
+
+      <section class="section examples" id="intermedios">
+        <div class="section-heading">
+          <p class="section-kicker">Programas intermedios</p>
+          <h2>Ejercicios con logica y funciones</h2>
+        </div>
+        <div class="program-grid">
+          <article class="program-card">
+            <h2>7. Agenda de contactos</h2>
+            <p>Guarda datos en diccionarios y permite consultas.</p>
+            <pre class="code-block"><code>contactos = {
+    "Ana": "55 1111 2222",
+    "Luis": "55 3333 4444"
+}
+print(contactos["Ana"])</code></pre>
+            <span class="result-line">Salida: 55 1111 2222</span>
+          </article>
+          <article class="program-card">
+            <h2>8. Validador de contrasena</h2>
+            <p>Comprueba reglas usando condiciones.</p>
+            <pre class="code-block"><code>password = "Python2026"
+larga = len(password) >= 8
+tiene_numero = any(c.isdigit() for c in password)
+print(larga and tiene_numero)</code></pre>
+            <span class="result-line">Resultado: True</span>
+          </article>
+          <article class="program-card">
+            <h2>9. Inventario simple</h2>
+            <p>Actualiza existencias de productos.</p>
+            <pre class="code-block"><code>inventario = {"mouse": 10, "teclado": 6}
+inventario["mouse"] -= 2
+inventario["monitor"] = 4
+print(inventario)</code></pre>
+            <span class="result-line">Salida: {'mouse': 8, 'teclado': 6, 'monitor': 4}</span>
+          </article>
+          <article class="program-card">
+            <h2>10. Caja registradora</h2>
+            <p>Calcula subtotales, IVA y total.</p>
+            <pre class="code-block"><code>productos = [120, 80, 250]
+subtotal = sum(productos)
+iva = subtotal * 0.16
+total = subtotal + iva
+print(f"Total: ${total}")</code></pre>
+            <span class="result-line">Salida: Total $522.0</span>
+          </article>
+          <article class="program-card">
+            <h2>11. Funciones reutilizables</h2>
+            <p>Ordena codigo en piezas faciles de mantener.</p>
+            <pre class="code-block"><code>def calcular_total(precio, cantidad):
+    return precio * cantidad
+
+print(calcular_total(299, 3))</code></pre>
+            <span class="result-line">Resultado: 897</span>
+          </article>
+          <article class="program-card">
+            <h2>12. Juego adivina el numero</h2>
+            <p>Combina ciclos, condiciones y aleatoriedad.</p>
+            <pre class="code-block"><code>secreto = 4
+intento = 7
+if intento == secreto:
+    print("Ganaste")
+else:
+    print("Sigue intentando")</code></pre>
+            <span class="result-line">Salida: Sigue intentando</span>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="datos">
+        <div class="section-heading">
+          <p class="section-kicker">Analisis de datos</p>
+          <h2>Ejemplos con pandas, NumPy y Matplotlib</h2>
+        </div>
+        <div class="program-grid">
+          <article class="program-card">
+            <h2>13. Crear una tabla con pandas</h2>
+            <p>Representa datos como una tabla facil de filtrar.</p>
+            <pre class="code-block"><code>import pandas as pd
+df = pd.DataFrame({
+    "producto": ["Curso", "Taller", "Material"],
+    "ventas": [12, 8, 20]
+})
+print(df)</code></pre>
+            <span class="result-line">Salida: tabla con Curso, Taller y Material</span>
+          </article>
+          <article class="program-card">
+            <h2>14. Filtrar ventas altas</h2>
+            <p>Selecciona registros que cumplan una condicion.</p>
+            <pre class="code-block"><code>ventas_altas = df[df["ventas"] >= 10]
+print(ventas_altas)</code></pre>
+            <span class="result-line">Salida: registros de Curso y Material</span>
+          </article>
+          <article class="program-card">
+            <h2>15. Columna calculada</h2>
+            <p>Calcula ingresos con precio y cantidad.</p>
+            <pre class="code-block"><code>df["precio"] = [299, 199, 99]
+df["ingreso"] = df["ventas"] * df["precio"]
+print(df)</code></pre>
+            <span class="result-line">Salida: ingresos 3588, 1592 y 1980</span>
+          </article>
+          <article class="program-card">
+            <h2>16. Resumen por categoria</h2>
+            <p>Agrupa datos para obtener totales.</p>
+            <pre class="code-block"><code>resumen = df.groupby("producto")["ingreso"].sum()
+print(resumen)</code></pre>
+            <span class="result-line">Salida: total de ingreso agrupado por producto</span>
+          </article>
+          <article class="program-card">
+            <h2>17. Grafica de barras</h2>
+            <p>Convierte una tabla en una visualizacion.</p>
+            <pre class="code-block"><code>import matplotlib.pyplot as plt
+plt.bar(df["producto"], df["ingreso"])
+plt.title("Ingresos por producto")
+plt.show()</code></pre>
+            <span class="result-line">Salida: grafica de barras de ingresos por producto</span>
+          </article>
+          <article class="program-card">
+            <h2>18. Analisis con NumPy</h2>
+            <p>Calcula promedios, maximos y minimos.</p>
+            <pre class="code-block"><code>import numpy as np
+datos = np.array([12, 8, 20, 15])
+print(datos.mean())
+print(datos.max())</code></pre>
+            <span class="result-line">Salida: promedio 13.75 y maximo 20</span>
+          </article>
+        </div>
+      </section>
+
+      <section class="section examples" id="practicas">
+        <div class="section-heading">
+          <p class="section-kicker">Practicas en VS Code</p>
+          <h2>Codigo ejecutado con sus resultados</h2>
+          <p>Ejemplos de clase con codigo, salidas de consola, tablas y graficas.</p>
+        </div>
+        <div class="example-grid">
+          <article>
+            <img src="examples/curso-ejemplo-01.png" alt="Practica de variables en Python" />
+            <div><h3>Variables y salida</h3><p>Primera celda con texto, variables y resultado impreso.</p></div>
+          </article>
+          <article>
+            <img src="examples/curso-ejemplo-02.png" alt="Practica de funciones y pandas en Python" />
+            <div><h3>Funciones</h3><p>Funcion para calcular descuentos y ticket de salida.</p></div>
+          </article>
+          <article>
+            <img src="examples/curso-ejemplo-02.png" alt="Practica de pandas con tabla de ventas" />
+            <div><h3>pandas</h3><p>Tabla de ventas, ingreso calculado y resumen por producto.</p></div>
+          </article>
+          <article>
+            <img src="examples/curso-ejemplo-03.png" alt="Practica de grafica con Matplotlib" />
+            <div><h3>Matplotlib</h3><p>Grafica creada desde los datos procesados.</p></div>
+          </article>
+          <article>
+            <img src="examples/curso-ejemplo-03.png" alt="Practica de mini analisis final" />
+            <div><h3>Mini analisis final</h3><p>Seguimiento de asistencia y conclusion del proyecto.</p></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="final-cta">
+        <img src="assets/pricing.png" alt="Precio del curso de Python" />
+        <div>
+          <p class="section-kicker">Inscripcion</p>
+          <h2>Aprende construyendo programas reales</h2>
+          <p>Escribe por WhatsApp para recibir informacion, resolver dudas y apartar tu lugar.</p>
+          <a class="btn btn-primary" data-whatsapp href="#">Inscribirme por WhatsApp</a>
+        </div>
+      </section>
+    </main>
+
+    <a class="floating-whatsapp" data-whatsapp href="#" aria-label="Contactar por WhatsApp">WhatsApp</a>
+    <footer>
+      <p>Curso de Python desde Cero + Introduccion al Analisis de Datos</p>
+      <a data-whatsapp href="#">+52 55 7248 5537</a>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
+
+
